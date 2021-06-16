@@ -1,6 +1,6 @@
 # Disease Predictor
 
-A web app for heart disease prediction, diabetes prediction and breast cancer prediciton using Machine Learning based on the Kaggle Datasets. 
+A web application for Heart Disease Prediction, Diabetes Prediction and Breast Cancer Prediciton using Machine Learning based on the Kaggle Datasets. 
 
 ## Getting Started
 
@@ -12,7 +12,7 @@ Follow the instructions to run the system on your local machine :
 
 First, clone the project and 
 ```
-https://github.com/theArjun/disease-predictor.git
+https://github.com/simran2104/Disease-Predictor-Django-Web-Application
 ```
 
 Install the virtual environment.
@@ -44,9 +44,3 @@ python manage.py runserver
 ## Contributing
 
 Please fork this project and send us a pull request.
-
-## Authors
-
-* **Arjun Adhikari**
-
-
